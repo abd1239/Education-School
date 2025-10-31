@@ -1,0 +1,114 @@
+.contact .container{
+    background-color: #2e3267;
+    margin: 13rem auto 7rem;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    padding: 4rem;
+    height: 20%;
+    gap: 4rem; 
+    border-radius: 1rem;
+}
+
+.contact .container .container-left{
+    background-color: #6c63ff;
+    padding: 2rem;
+    color: #fff;
+    border-radius: 1rem;
+    height: 130%;
+    position: relative;
+    bottom: 7rem;
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.contact .container .container-left img{
+    width: 250px;
+    margin-bottom: 3rem;
+}
+
+.contact .container .container-left h1{
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+.contact .container .container-left p{
+line-height: 1.6;
+margin-bottom: 2rem;
+}
+
+.contact .container .container-left .span-1{
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.contact .container .container-left .span-2{
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.contact .container .container-left .span-3{
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.social-contact{
+    display: flex;
+    gap: 2rem;
+    margin-left: 3.5rem;
+    font-size: 18px;
+}
+
+form{
+    display: flex ;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-right: 4rem;
+}
+form .form-name{
+    display: flex;
+    gap: 1.2rem;
+}
+
+form .form-name input[type='text']{
+    width: 50%;
+}
+
+input , textarea{
+    width: 100%;
+    background-color:#1f2641 ;
+    padding: 1rem;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.contact__form .btn{
+    width: fit-content;
+    display: block;
+    margin-top: 1rem;
+}
+
+
+@media screen  and (max-width: 1024px){
+    .contact{
+
+    }
+
+    .contact .container{
+        gap: 1.5rem;
+        /* margin-top: 3rem; */
+        height: auto;
+        padding: 1.5rem;
+    }
+    
+    .contact .container-left{
+        width: auto;
+        height: 30%;
+    }
+}

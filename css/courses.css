@@ -1,0 +1,46 @@
+
+    <!--============ start courses ============== -->
+
+    <div class="courses">
+      <div class="container">
+        <h1 class="glopal-h1">our popular courses</h1>
+        <div class="courses-box">
+          <div class="box">
+            <img src="img/course1.jpg" alt="" />
+            <div class="content-box">
+              <h2>Resbonsive social media website Ui Design</h2>
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Tempore, aperiam illo reiciendis veniam velit modi veritatis
+                facilis placeat delectus voluptatem optio sunt explicabo.
+              </p>
+              <a href="courses.html">Learn More</a>
+            </div>
+          </div>
+          <div class="box">
+            <img src="img/course2.jpg" alt="" />
+            <div class="content-box">
+              <h2>Resbonsive social media website Ui Design</h2>
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Tempore, aperiam illo reiciendis veniam velit modi veritatis
+                facilis placeat delectus voluptatem optio sunt explicabo.
+              </p>
+              <a href="courses.html">Learn More</a>
+            </div>
+          </div>
+          <div class="box">
+            <img src="img/course3.jpg" alt="" />
+            <div class="content-box">
+              <h2>Resbonsive social media website Ui Design</h2>
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Tempore, aperiam illo reiciendis veniam velit modi veritatis
+                facilis placeat delectus voluptatem optio sunt explicabo.
+              </p>
+              <a href="courses.html">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
